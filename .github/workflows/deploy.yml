@@ -42,7 +42,7 @@ jobs:
       - run: npm run build
         env:
           PUBLIC_SHARED_REMOTE_URL: /mfe-showcase-shared/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: catalog/dist
 
