@@ -1,0 +1,39 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"lib": ["ES2023", "DOM", "DOM.Iterable"],
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"jsx": "react-jsx",
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"noImplicitOverride": true,
+		"noFallthroughCasesInSwitch": true,
+		"forceConsistentCasingInFileNames": true,
+		"isolatedModules": true,
+		"verbatimModuleSyntax": true,
+		"esModuleInterop": true,
+		"resolveJsonModule": true,
+		"useDefineForClassFields": true,
+		"skipLibCheck": true,
+		"noEmit": true,
+		"types": ["@rsbuild/core/types", "node"],
+		"paths": {
+			"@apiClient": ["./src/apiClient"],
+			"@blocks": ["./src/blocks"],
+			"@components": ["./src/components"],
+			"@constants": ["./src/constants"],
+			"@hooks": ["./src/hooks"],
+			"@i18n": ["./src/i18n"],
+			"@mocks": ["./src/mocks"],
+			"@modules": ["./src/modules"],
+			"@screens": ["./src/screens"],
+			"@screens/*": ["./src/screens/*"],
+			"@store": ["./src/store"],
+			"@tests": ["./src/tests"],
+			"@utils": ["./src/utils"],
+			"shared/*": ["./@mf-types/shared/*"]
+		}
+	},
+	"include": ["src", "config", "*.config.ts"]
+}

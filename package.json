@@ -1,0 +1,67 @@
+{
+	"name": "@acme/catalog",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"engines": { "node": ">=22" },
+	"scripts": {
+		"dev": "rsbuild dev",
+		"dev:standalone": "rsbuild dev --env-mode standalone",
+		"build": "rsbuild build && node scripts/generateManifest.mjs",
+		"preview": "rsbuild preview",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome lint .",
+		"format": "biome format --write .",
+		"fix": "biome check --write .",
+		"check": "biome check . && npm run typecheck && cspell --no-progress \"src/**/*.{ts,tsx}\"",
+		"test": "vitest run",
+		"types:pull": "node scripts/pullFederatedTypes.mjs",
+		"prepare": "husky"
+	},
+	"lint-staged": {
+		"*.{ts,tsx}": [
+			"biome check --write --no-errors-on-unmatched",
+			"cspell --no-progress --no-must-find-files"
+		]
+	},
+	"dependencies": {
+		"@hookform/resolvers": "7.0.26",
+		"@mantine/core": "8.3.18",
+		"@mantine/dates": "8.3.18",
+		"@mantine/hooks": "8.3.18",
+		"@mantine/notifications": "8.3.18",
+		"@tabler/icons-react": "3.61.0",
+		"@tanstack/react-query": "5.108.9",
+		"dayjs": "1.11.23",
+		"i18next": "27.2.16",
+		"immer": "11.2.26",
+		"msw": "2.15.0",
+		"react": "19.3.1",
+		"react-dom": "19.3.1",
+		"react-hook-form": "7.94.0",
+		"react-i18next": "18.0.4",
+		"react-router": "7.18.8",
+		"zod": "4.6.7",
+		"zustand": "5.1.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.12",
+		"@cspell/dict-pt-pt": "3.0.9",
+		"@module-federation/rsbuild-plugin": "2.9.7",
+		"@rsbuild/core": "2.3.10",
+		"@rsbuild/plugin-react": "2.1.1",
+		"@testing-library/dom": "10.4.2",
+		"@testing-library/jest-dom": "8.0.0",
+		"@testing-library/react": "16.3.3",
+		"@testing-library/user-event": "14.6.15",
+		"@types/node": "26.6.12",
+		"@types/react": "19.3.4",
+		"@types/react-dom": "19.3.0",
+		"cspell": "10.7.0",
+		"husky": "9.1.7",
+		"jsdom": "31.3.0",
+		"lint-staged": "17.7.1",
+		"typescript": "5.9.3",
+		"vitest": "5.1.2"
+	}
+}

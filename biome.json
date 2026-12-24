@@ -1,0 +1,53 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+	"vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+	"files": {
+		"includes": [
+			"src/**/*.ts",
+			"src/**/*.tsx",
+			"config/**/*.ts",
+			"scripts/**/*.mjs",
+			"*.ts",
+			"!**/node_modules",
+			"!**/dist",
+			"!**/@mf-types",
+			"!**/mockServiceWorker.js"
+		],
+		"ignoreUnknown": true
+	},
+	"formatter": { "enabled": true, "indentStyle": "tab", "lineEnding": "lf", "lineWidth": 100 },
+	"assist": { "actions": { "source": { "organizeImports": "on" } } },
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"recommended": true,
+			"a11y": { "noSvgWithoutTitle": "off" },
+			"correctness": {
+				"useHookAtTopLevel": "error",
+				"useExhaustiveDependencies": "warn",
+				"noUnusedImports": "error",
+				"noUnusedVariables": "error"
+			},
+			"style": {
+				"useImportType": "error",
+				"noNonNullAssertion": "error",
+				"useConst": "error",
+				"noDefaultExport": "error",
+				"useEnumInitializers": "error"
+			},
+			"suspicious": {
+				"noExplicitAny": "error",
+				"noConsole": "warn",
+				"noDebugger": "error",
+				"noAlert": "warn"
+			}
+		}
+	},
+	"overrides": [
+		{
+			"includes": ["**/rsbuild.config.ts", "**/vitest.config.ts", "**/playwright.config.ts"],
+			"linter": { "rules": { "style": { "noDefaultExport": "off" } } }
+		}
+	],
+	"javascript": { "formatter": { "quoteStyle": "double" } }
+}

@@ -1,0 +1,40 @@
+{
+	"version": "0.2",
+	"language": "en",
+	"import": ["@cspell/dict-pt-pt/cspell-ext.json"],
+	"ignorePaths": [
+		"**/node_modules/**",
+		"**/dist/**",
+		"**/@mf-types/**",
+		"package-lock.json",
+		"**/mockServiceWorker.js"
+	],
+	"words": [
+		"acme",
+		"backoffice",
+		"biomejs",
+		"dayjs",
+		"hookform",
+		"immer",
+		"jsdom",
+		"lngs",
+		"mantine",
+		"msw",
+		"nginx",
+		"português",
+		"refetches",
+		"rsbuild",
+		"rspack",
+		"segoe",
+		"tabler",
+		"tanstack",
+		"vitest",
+		"zustand"
+	],
+	"overrides": [
+		{
+			"filename": ["**/i18n.pt.ts", "**/*.fixtures.ts", "**/*.test.ts", "**/*.test.tsx"],
+			"language": "en,pt-PT"
+		}
+	]
+}
