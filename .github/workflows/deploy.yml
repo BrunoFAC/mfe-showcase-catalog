@@ -22,11 +22,11 @@ jobs:
       run:
         working-directory: catalog
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: catalog
       # Sibling checkout: the ../shared source that Vitest aliases federated imports to.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: BrunoFAC/mfe-showcase-shared
           path: shared
