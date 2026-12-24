@@ -21,6 +21,7 @@ const TEST_ENV = { PUBLIC_API_URL: "http://localhost" };
  * node_modules (one React, one store, one QueryClient), never to ../shared/node_modules.
  */
 const DEDUPE = [
+	"@fontsource/inter",
 	"@hookform/resolvers",
 	"@mantine/core",
 	"@mantine/dates",

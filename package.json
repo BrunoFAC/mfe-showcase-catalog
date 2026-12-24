@@ -3,7 +3,9 @@
 	"version": "0.1.0",
 	"private": true,
 	"type": "module",
-	"engines": { "node": ">=22" },
+	"engines": {
+		"node": ">=22"
+	},
 	"scripts": {
 		"dev": "rsbuild dev",
 		"dev:standalone": "rsbuild dev --env-mode standalone",
@@ -47,6 +49,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.12",
 		"@cspell/dict-pt-pt": "3.0.9",
+		"@fontsource/inter": "5.3.2",
 		"@module-federation/rsbuild-plugin": "2.9.7",
 		"@rsbuild/core": "2.3.10",
 		"@rsbuild/plugin-react": "2.1.1",
